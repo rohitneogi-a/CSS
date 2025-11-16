@@ -1,0 +1,27 @@
+/*  #ff3368; #ecfdff; */
+
+h1{
+    color: #ff3368 ;
+}
+
+.para{
+    color : #008000;
+
+}
+
+#btn{
+    background-color: #ff0000;
+    color: white;
+
+}
+
+/* Pseudo Class CSS */
+#btn:hover{
+background-color: black;
+color: white;
+}
+/* just because Css Specificity it is not possible to target the html tags */
+/* a:hover {
+background-color: black;
+color: white;
+} */
